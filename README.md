@@ -20,8 +20,8 @@ To write a program to predict daily temperature , PM2.5 pollution level and Ener
 ```
 /*
 Program to implement the Random Forest Algorithm to predict daily temperature , PM2.5 pollution level and Energy based on environmental sensor data.
-Developed by: AMARNATH S
-RegisterNumber: 212224250001
+Developed by: RAJESH S 
+RegisterNumber: 212225040329
 */
 import pandas as pd
 import numpy as np
